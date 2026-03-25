@@ -166,7 +166,7 @@ main.dart
 
 1. Clone repository
 
-git clone <your-repository-link>
+git clone https://github.com/UzmaAli27/task-manager-flutter.git
 
 2. Navigate to project folder
 
@@ -208,7 +208,7 @@ Additionally, I optimized search performance using debounced filtering and added
 
 ## Demo Video Link
 
-(Add Google Drive video link here)
+https://drive.google.com/file/d/117G4hORrlHepTQeyIoVXFGiY8-kdm71h/view?usp=sharing
 
 The video demonstrates:
 
@@ -224,3 +224,6 @@ The video demonstrates:
 
 Track Selected: Track B – Mobile Specialist
 Stretch Goal Implemented: Debounced Smart Search with Highlighted Results
+
+##AUTHOR
+UZMA ALI
