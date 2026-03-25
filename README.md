@@ -182,25 +182,6 @@ flutter run
 
 ---
 
-## AI Usage Report
-
-AI tools used:
-
-ChatGPT assisted with:
-
-• Architecture planning
-• Provider state management structure
-• Hive integration guidance
-• Debounced search implementation
-• Highlighted search UI logic
-
-Example challenge solved using AI:
-
-Initially draft persistence logic was overwriting edit-mode task values.
-This was resolved by separating edit-mode initialization from draft restoration logic inside initState().
-
----
-
 ## Technical Decision I Am Proud Of
 
 I implemented dependency-based task blocking logic where tasks remain visually disabled until prerequisite tasks are completed. This ensures task workflow integrity and improves usability.
